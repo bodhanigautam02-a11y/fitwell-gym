@@ -14,29 +14,29 @@ const Sidebar = () => {
 
       <nav className="sidebar-nav">
         <NavLink to="/dashboard" className={({isActive}) => isActive ? "nav-item active" : "nav-item"}>
-          <LayoutDashboard size={20} /> Dashboard
+          <LayoutDashboard size={20} /> <span>Dashboard</span>
         </NavLink>
         <NavLink to="/trainers" className={({isActive}) => isActive ? "nav-item active" : "nav-item"}>
-          <Users size={20} /> Our Trainers
+          <Users size={20} /> <span>Our Trainers</span>
         </NavLink>
         <NavLink to="/workout-plans" className={({isActive}) => isActive ? "nav-item active" : "nav-item"}>
-          <FileText size={20} /> Workout Plans
+          <FileText size={20} /> <span>Workout Plans</span>
         </NavLink>
         <NavLink to="/nutrition" className={({isActive}) => isActive ? "nav-item active" : "nav-item"}>
-          <Apple size={20} /> Nutrition Log
+          <Apple size={20} /> <span>Nutrition Log</span>
         </NavLink>
         <NavLink to="/analytics" className={({isActive}) => isActive ? "nav-item active" : "nav-item"}>
-          <BarChart2 size={20} /> Analytics
+          <BarChart2 size={20} /> <span>Analytics</span>
         </NavLink>
         <NavLink to="/profile" className={({isActive}) => isActive ? "nav-item active" : "nav-item"}>
-          <User size={20} /> Profile
+          <User size={20} /> <span>Profile</span>
         </NavLink>
         <NavLink to="/settings" className={({isActive}) => isActive ? "nav-item active" : "nav-item"}>
-          <Settings size={20} /> Settings
+          <Settings size={20} /> <span>Settings</span>
         </NavLink>
         
         <button onClick={() => { localStorage.clear(); window.location.href='/'; }} className="nav-item" style={{background: 'transparent', border: 'none', color: 'var(--text-muted)', width: '100%', textAlign: 'left', cursor: 'pointer', marginTop: 'auto', paddingTop: '2rem'}}>
-          <LogOut size={20} /> Logout
+          <LogOut size={20} /> <span>Logout</span>
         </button>
       </nav>
 

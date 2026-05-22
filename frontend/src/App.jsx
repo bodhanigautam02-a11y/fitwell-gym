@@ -35,7 +35,7 @@ function App() {
   const refreshUser = async () => {
     if (!user) return;
     try {
-      const res = await axios.get(`http://localhost:5000/api/users/${user.id}`);
+      const res = await axios.get(`https://fitwell-gym.onrender.com/api/users/${user.id}`);
       setUser(res.data.user);
       localStorage.setItem('user', JSON.stringify(res.data.user));
     } catch (err) {

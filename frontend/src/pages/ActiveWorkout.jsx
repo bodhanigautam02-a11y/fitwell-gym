@@ -40,7 +40,7 @@ const ActiveWorkout = ({ currentUser, refreshUser }) => {
       // Log the workout to the backend using actual elapsed time
       const elapsedMinutes = Math.max(1, Math.round(seconds / 60));
       
-      await axios.post('http://localhost:5000/api/users/workout', {
+      await axios.post('https://fitwell-gym.onrender.com/api/users/workout', {
         userId: currentUser?.id,
         workoutName: workoutDetails.name || workoutDetails.workoutName,
         durationMinutes: elapsedMinutes,

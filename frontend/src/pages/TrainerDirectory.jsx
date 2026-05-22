@@ -18,7 +18,7 @@ const TrainerDirectory = ({ isAuth, currentUser }) => {
   useEffect(() => {
     const fetchTrainers = async () => {
       try {
-        const response = await axios.get('http://localhost:5000/api/trainers');
+        const response = await axios.get('https://fitwell-gym.onrender.com/api/trainers');
         setTrainers(response.data);
       } catch (err) {
         setError('Failed to load trainers. Is the backend running?');

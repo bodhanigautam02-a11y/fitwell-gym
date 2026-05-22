@@ -9,7 +9,7 @@ const Settings = ({ currentUser }) => {
     <div className="animate-fade-in" style={{ padding: '1rem', maxWidth: '1000px', margin: '0 auto' }}>
       <h2 style={{ fontSize: '2.5rem', fontWeight: '800', marginBottom: '2rem' }}>Settings</h2>
       
-      <div style={{ display: 'flex', gap: '3rem', alignItems: 'flex-start' }}>
+      <div className="flex-row-mobile-col" style={{ display: 'flex', gap: '3rem', alignItems: 'flex-start' }}>
         
         {/* Settings Sidebar Navigation */}
         <div style={{ width: '250px', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>

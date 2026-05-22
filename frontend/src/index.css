@@ -134,3 +134,58 @@ ul { list-style: none; }
 }
 input:checked + .slider { background-color: var(--primary); }
 input:checked + .slider:before { transform: translateX(20px); background-color: var(--bg-dark); }
+
+/* --- RESPONSIVE LAYOUT --- */
+@media (max-width: 1024px) {
+  .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+  .grid-cols-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .dashboard-grid { grid-template-columns: 1fr; }
+  
+  /* Convert Sidebar to Bottom Navigation */
+  .sidebar {
+    width: 100%; height: 75px;
+    top: auto; bottom: 0; left: 0; right: 0;
+    flex-direction: row; justify-content: space-around; align-items: center;
+    padding: 0 0.5rem; border-right: none; border-top: 1px solid var(--border-color);
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .sidebar-logo { display: none; }
+  .sidebar-nav { flex-direction: row; justify-content: space-around; width: 100%; margin: 0; padding: 0; }
+  
+  .nav-item { 
+    padding: 0.5rem; 
+    flex-direction: column; 
+    gap: 0.3rem; 
+    font-size: 0.65rem; 
+    justify-content: center; 
+    align-items: center;
+    border-radius: 12px;
+  }
+  
+  /* Hide the text labels for bottom nav, keep only icons */
+  .nav-item span { display: none; }
+  
+  /* Hide bottom items (Logout) to save space, or move them elsewhere */
+  .sidebar-bottom { display: none; }
+  
+  /* Expand main content */
+  .main-content {
+    margin-left: 0; max-width: 100vw;
+    padding: 1.5rem 1rem; padding-bottom: 100px;
+  }
+  
+  .header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .header h1 { font-size: 1.6rem; }
+  
+  /* Responsive Utility Classes */
+  .flex-row-mobile-col { display: flex !important; flex-direction: column !important; gap: 1.5rem !important; }
+  .flex-row-mobile-col > div { width: 100% !important; }
+  
+  /* General Typography Scaling */
+  h2 { font-size: 1.8rem !important; }
+  h3 { font-size: 1.3rem !important; }
+}

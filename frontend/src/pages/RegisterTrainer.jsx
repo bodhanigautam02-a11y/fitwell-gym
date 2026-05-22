@@ -24,7 +24,7 @@ const RegisterTrainer = () => {
     setError('');
     
     try {
-      await axios.post('http://localhost:5000/api/trainers', formData);
+      await axios.post('https://fitwell-gym.onrender.com/api/trainers', formData);
       navigate('/trainers');
     } catch (err) {
       setError(err.response?.data?.message || 'Something went wrong. Please try again.');

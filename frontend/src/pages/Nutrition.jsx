@@ -26,7 +26,7 @@ const Nutrition = ({ currentUser, refreshUser }) => {
     
     setIsSubmitting(true);
     try {
-      await axios.post('http://localhost:5000/api/users/nutrition', {
+      await axios.post('https://fitwell-gym.onrender.com/api/users/nutrition', {
         userId: currentUser?.id,
         calories: parseInt(calories)
       });
@@ -99,7 +99,7 @@ const Nutrition = ({ currentUser, refreshUser }) => {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
+      <div className="flex-row-mobile-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
         
         {/* Left Side: Add Meal Form */}
         <div className="widget-card">

@@ -25,7 +25,7 @@ const Checkout = ({ currentUser, refreshUser }) => {
     // Simulate Razorpay network processing
     setTimeout(async () => {
       try {
-        await axios.post('http://localhost:5000/api/users/select-trainer', {
+        await axios.post('https://fitwell-gym.onrender.com/api/users/select-trainer', {
           userId: currentUser?.id,
           trainerId: orderDetails.trainerId,
           plan: orderDetails.planName
